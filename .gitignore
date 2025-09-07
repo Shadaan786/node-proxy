@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# dotenv environment files (very important 🔑)
+.env
+.env.local
+.env.*.local
+
+# Build/coverage files (if any)
+dist/
+build/
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
+
+
+# Uploads
+uploads/    
